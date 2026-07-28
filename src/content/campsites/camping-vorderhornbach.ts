@@ -96,7 +96,7 @@ const campsite: CampsiteConfig = {
     heading: "Dein Weg ins Lechtal",
     modes: [
       { title: "Mit dem Auto", text: "Über die Fernpassstraße B179 ins Tiroler Lechtal, dann Richtung Steeg bis Vorderhornbach 113 — Parkplätze am Platz." },
-      { title: "Mit Bahn & Bus", text: "Bahnhof Reutte in Tirol, weiter mit dem Lechtal-Bus Richtung Steeg bis Vorderhornbach — Abholung auf Anfrage." },
+      { title: "Mit Bahn & Bus", text: "Bahnhof Reutte in Tirol, weiter mit dem Lechtal-Bus Richtung Steeg bis Vorderhornbach." },
       { title: "Lage", text: "Mitten im Naturpark Tiroler Lechtal, direkt am Lechwanderweg und Lechradweg zwischen Lechtaler und Allgäuer Alpen." },
     ],
   },
